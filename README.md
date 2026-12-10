@@ -61,6 +61,10 @@ Como pacotes `.deskthemepack` não alteram a tela de bloqueio por padrão no Win
 powershell -NoProfile -ExecutionPolicy Bypass -File .\script\tela-bloqueio.ps1
 ```
 
+~~~
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tela-bloqueio.ps1
+~~~
+
 > **Dica:** Pressione **`Win + L`** logo após executar o comando para bloquear a sessão e conferir o resultado na hora.
 
 ---
